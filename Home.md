@@ -116,9 +116,16 @@ Hemos intentado crear un base de datos con ayuda de Danny mediante PHP pero al f
 
 ## WEBGRAFÍA
 Las páginas que hemos visitado y nos han ayudado ha realizar este proyecto son las siguientes:
+
 https://www.w3schools.com/
+
 https://www.lawebera.es/diseno-web-html-5
+
 https://www.normacomics.com/
+
 https://www.totcomic.com/
+
 https://www.continuara-comics.com/
+
 http://www.gigamesh.com/
+
