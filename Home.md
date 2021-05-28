@@ -82,12 +82,12 @@ Si entramos en la sección Contacto podemos ver el mapa insertado de Google Maps
 (FOTO DE LA PÁGINA DE CONTACTO EN MÓVIL)
 (FOTO CSS Y HTML)
 
-Otros elementos que hemos modificado ha sido la barra lateral (scrollbar) de la página, cambiando el color de la barra, el color del fondo y su tamaño. Este elemento desarrolla a partir de css:
+Otros elementos que hemos modificado ha sido la barra lateral (scrollbar) de la página, cambiando el color de la barra, el color del fondo y su tamaño. Este elemento se desarrolla a partir de css, donde podemos ver el tamaño el color y las sombras totalmente personalizado:
 
 (FOTO DE UNA BARRA LATERAL NORMAL Y LUEGO LA NUESTRA YA MODIFICADA)
 (FOTO DE CSS)
 
-Por último, el footer con todas nuestras redes sociales, email, teléfono, localización física de la tienda y los productos asociados que se han visto anteriormente. El html de la sección correspondiente:
+Por último, el footer con todas nuestras redes sociales, email, teléfono, localización física de la tienda y los productos asociados que se han visto anteriormente. El html de la sección correspondiente donde vemos como hemos modificado el color, el tamaño y las columnas correspondientes:
 
 (FOTO DEL FOOTER)
 (FOTO DEL FOOTER DESDE MÓVIL)
