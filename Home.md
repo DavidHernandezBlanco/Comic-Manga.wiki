@@ -102,10 +102,23 @@ Por último, el footer con todas nuestras redes sociales, email, teléfono, loca
 (FOTO DE HTML Y CSS)
 
 ## CONCLUSIONES TÉCNICAS
-
+Nuestras principales conclusiones sobre este proyecto han sido que hemos perfilado nuestra página web de una forma muy ordenada y ergonómica para los clientes, perfecta para realizar una compra de un cómic, manga o incluso merchandising sobre nuestra tienda.
+Hemos intentado crear un base de datos con ayuda de Danny mediante PHP pero al final, por falta de tiempo no lo hemos terminado y lo hemos dejado de lado para centrarnos en otras cosas importantes de la página.
 
 ## OPINIÓN PERSONAL
+**David:** Ha sido una experiencia inolvidable, porque es la primera página web medio profesional que realizo y me ha gustado mucho trabajar en equipo y ya poder acostumbrarme poco a poco al trabajo de desarrollador web. He aprendido mucho por mi propia cuenta sobre HTML, CSS y JavaScript a partir de la base inicial que hemos aprendido en clase.
+
+**Manel:**
+
+
+**Noel:**
 
 
 ## WEBGRAFÍA
-
+Las páginas que hemos visitado y nos han ayudado ha realizar este proyecto son las siguientes:
+https://www.w3schools.com/
+https://www.lawebera.es/diseno-web-html-5
+https://www.normacomics.com/
+https://www.totcomic.com/
+https://www.continuara-comics.com/
+http://www.gigamesh.com/
