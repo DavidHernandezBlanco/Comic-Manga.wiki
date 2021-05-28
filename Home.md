@@ -101,3 +101,11 @@ Por último, el footer con todas nuestras redes sociales, email, teléfono, loca
 (FOTO DEL FOOTER DESDE MÓVIL)
 (FOTO DE HTML Y CSS)
 
+## CONCLUSIONES TÉCNICAS
+
+
+## OPINIÓN PERSONAL
+
+
+## WEBGRAFÍA
+
