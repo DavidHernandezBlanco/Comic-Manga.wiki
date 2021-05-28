@@ -21,6 +21,7 @@ Nuestra página web está principalmente desarrollada en lenguaje HTML5, CSS y J
 
 (FOTO DE LOS LOGOS HTML5, CSS, JAVASCRITP, GITHUB, VISUAL STUDIO Y NETLIFY.)
 
+## HEADER
 Nuestra página está divida en secciones para su mejor maleabilidad. La primera de estas es el Header, que contiene el logo y el nombre de la empresa en un fondo personalizado.↓
 
 (FOTO DEL HEADER)
@@ -37,12 +38,14 @@ Si la página es vista desde un dispositivo móvil las secciones de la barra se 
 
 (FOTO DE LA BARRA DE NAVEGACIÓN DESDE MÓVIL)
 
+## SECCIÓN 1
 La siguiente sección es la sección 1, que contiene los cómics que vende la tienda dueña de la página. Estos cómics están situados uno al lado del otro en líneas de 5 para abarcar mejor el espacio. Debajo de la imagen de cada cómic se encuentra su nombre, precio, la valoración estimada por los clientes y un botón de “Ver producto”. Al pasar el ratón por delante de la imagen crece en tamaño automáticamente. Pulsando el botón, lleva a una página del cómic específico que explicaremos más adelante.
 El div que recoge la section-1 tiene como clase relleno-lateral, que como el nombre indica le da relleno a ambos lados. Dentro del div existen otros que dividen los cómics entre ellos con la clase gallery pero el primero es para el título de la sección con la clase column-1 que hemos visto anteriormente y un h1.↓
 
 (FOTO DE LA SECCIÓN 1 CÓMICS)
 (FOTO DEL HTML Y CSS)
 
+## SECCIÓN 2
 En la siguiente sección, que es la sección 2, disponemos de los mangas en stock de la tienda, están situados de la misma forma que los cómics y tiene la misma función, si pulsamos en “Ver producto” podemos ir a la página de información del cómic.
 Aquí podemos ver el back end del primer producto de la sección manga:↓
 
@@ -56,6 +59,7 @@ Seleccionamos “Ver producto” para ir a la página del cómic o manga y ver t
 (FOTO DE LA PÁGINA DEL CÓMIC EN MÓVIL)
 (FOTO DEL HTML Y CSS)
 
+## SECCIÓN 3
 Si seguimos bajando encontraremos un apartado llamado Portadas , en el que dispone de imagen en alta resolución para que los cliente puedan descargarla e implementarla gratuitamente en su fondo de pantalla o para lo que prefieran. Consideramos que es una buena sección ya que si el cliente descarga una de las imagen y la implementa en su dispositivo se acordará de nuestra página web cada vez que mire la imagen.
 Aquí podemos ver el html de esta sección con sus respectivas flechas funcionales gracias a este código javascript:↓
 
@@ -63,6 +67,7 @@ Aquí podemos ver el html de esta sección con sus respectivas flechas funcional
 (FOTO DE LA SECCIÓN PORTADAS EN MÓVIL)
 (FOTO DEL HTML Y JAVASCRIPT)
 
+## SECCIÓN 4
 Seguidamente tenemos la sección 4 que contiene todo nuestro Merchandising de la tienda y su precio rebajado de precio un 15% en nuestras camisetas. El botón inferior del producto sirve para añadir al carrito y continuar con su compra de forma inmediata.
 Aquí podemos ver el html del primer producto de la sección Merchandising:↓
 
@@ -76,17 +81,20 @@ También disponemos de un botón estático en la parte inferior derecha de la p�
 (FOTO DEL BOTÓN WHATSAPP EN MÓVIL)
 (FOTO CSS Y HTML)
 
+## PÁGINA CONTACTO
 Si entramos en la sección Contacto podemos ver el mapa insertado de Google Maps donde sitúa la ubicación exacta de la tienda, un poco más abajo tenemos unas líneas donde el cliente puede escribir su nombre completo, el teléfono, el email y un mensaje para que el cliente pueda hacer una consulta al trabajador de la tienda. Este puede responder al mensaje enviado por el cliente mediante email o teléfono. Toda esta información personal es confidencial y se la compañía se hace responsable de los datos, explicamos todo en la misma página de contacto y visible para el cliente. Y el html de la sección:↓
 
 (FOTO DE LA PÁGINA DE CONTACTO)
 (FOTO DE LA PÁGINA DE CONTACTO EN MÓVIL)
 (FOTO CSS Y HTML)
 
+## BARRA LATERAL
 Otros elementos que hemos modificado ha sido la barra lateral (scrollbar) de la página, cambiando el color de la barra, el color del fondo y su tamaño. Este elemento se desarrolla a partir de css, donde podemos ver el tamaño el color y las sombras totalmente personalizado:↓
 
 (FOTO DE UNA BARRA LATERAL NORMAL Y LUEGO LA NUESTRA YA MODIFICADA)
 (FOTO DE CSS)
 
+## FOOTER
 Por último, el footer con todas nuestras redes sociales, email, teléfono, localización física de la tienda y los productos asociados que se han visto anteriormente. El html de la sección correspondiente donde vemos como hemos modificado el color, el tamaño y las columnas correspondientes:↓
 
 (FOTO DEL FOOTER)
