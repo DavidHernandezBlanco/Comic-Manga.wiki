@@ -3,14 +3,18 @@
 ### Profesor: Danny Larrea
 ### 02/06/2021 - SMX2
 
-# Que tenemos pensado?
+# Que vamos a hacer?
 Pensamos en hacer una página donde el cliente pueda ver los productos, que sea cómoda para ellos con una accesibilidad sencilla pero bien desarrollada. Ordenada y dividida por secciones utilizando HTML para el contenido, CSS para el estilo, JavaScript para la ergonomía de la página y PHP para la funcionalidad y la simplificación del contenido con bases de datos. También pensamos en tener una mayor variedad de productos y no solo limitarnos a la venta de comics y manga como ocurre en la mayoría de las otras tiendas para destacar entre la competencia.
 
-# Como lo vamos a hacer?
+(FOTO DEL GRÁFICO DE QUE HEMOS HECHO)
+
+# Cómo lo vamos a hacer?
 Empezamos haciendo varios iconos para la página y al final elegimos el que nos pareció mejor. Dividimos la tarea entre los tres, David y Noel construyeron y estilizaron la página inicial mientras Manel elegía los cómics y los manga que aparecerán en ella y construía las páginas individuales de estos. 
 David incorporó unos posters para ofrecer a los clientes algo gratuito como muestra de aprecio. 
 Después tuvimos la idea de agregar camisetas a los productos para poder ofrecer una mayor variedad y artículos que se pudiesen utilizar en el dia a dia. 
 También intentamos hacer las bases de datos con PHP que habíamos decidido, pero al final decidimos continuar con los lenguajes que conocemos mejor.
+
+(FOTO DE LA PLANIFICACIÓN)
 
 # Documentación del proyecto:
 Nuestra página web está principalmente desarrollada en lenguaje HTML5, CSS y JavaScript, documentado en Github. Para esto hemos utilizado el software de programación Visual Studio Code y subido a la página Netlify.
